@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>История на роботиката</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; color: #222; line-height: 1.6; }
+    nav { background: #16213e; display: flex; justify-content: center; gap: 30px; padding: 15px; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; font-size: 1rem; }
+    nav a:hover { color: #4fc3f7; }
+    header { background: #1a1a2e; color: #fff; text-align: center; padding: 80px 20px; }
+    header h1 { font-size: 2.5rem; }
+    section { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+    section h2 { font-size: 1.8rem; margin-bottom: 15px; color: #1a1a2e; }
+    section p { margin-bottom: 15px; font-size: 1.05rem; }
+    footer { background: #1a1a2e; color: #a0a0c0; text-align: center; padding: 30px 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Начало</a>
+    <a href="istoria.html">История</a>
+    <a href="vrednosti.html">Видове</a>
+    <a href="budeshno.html">Бъдеще</a>
+  </nav>
+
+  <header>
+    <h1>История на роботиката</h1>
+  </header>
+
+  <section>
+    <h2>Початъци</h2>
+    <p>Понятието „робот" е въведено през 1920 г. в пьесата „R.U.R." на Карел Чапек. Първите автоматизирани машини обаче се появяват още в античността — например автоматичният воден часовник на Ктизибий.</p>
+  </section>
+
+  <section>
+    <h2>Современна ера</h2>
+    <p>През 1954 г. Джордж Девол патентова първия програмируем индустриален робот. През 1961 г. Unimate — първият индустриален робот — е инсталиран в завод на General Motors в Уисконсин.</p>
+  </section>
+
+  <section>
+    <h2>Развитие</h2>
+    <p>В 1970-те и 1980-те роботите масово навлизат в автомобилостроенето. В 1990-те се появяват първите домашни роботи. Днес роботиката обхваща всичко — от хирургични системи до автономни коли.</p>
+  </section>
+
+  <footer>
+    <p>IT Курсов Проект &mdash; Роботика</p>
+  </footer>
+
+</body>
+</html>   

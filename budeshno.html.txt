@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бъдещето на роботиката</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; color: #222; line-height: 1.6; }
+    nav { background: #16213e; display: flex; justify-content: center; gap: 30px; padding: 15px; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; font-size: 1rem; }
+    nav a:hover { color: #4fc3f7; }
+    header { background: #1a1a2e; color: #fff; text-align: center; padding: 80px 20px; }
+    header h1 { font-size: 2.5rem; }
+    section { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+    section h2 { font-size: 1.8rem; margin-bottom: 15px; color: #1a1a2e; }
+    section p { margin-bottom: 15px; font-size: 1.05rem; }
+    footer { background: #1a1a2e; color: #a0a0c0; text-align: center; padding: 30px 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Начало</a>
+    <a href="istoria.html">История</a>
+    <a href="vrednosti.html">Видове</a>
+    <a href="budeshno.html">Бъдеще</a>
+  </nav>
+
+  <header>
+    <h1>Бъдещето на роботиката</h1>
+  </header>
+
+  <section>
+    <h2>Автономност</h2>
+    <p>Благодарение на изкуствения интелект, бъдещите роботи ще вземат все повече решения самостоятелно — без човешка намеса. Това ще промени транспорта, логистиката и дори домашния живот.</p>
+  </section>
+
+  <section>
+    <h2>Сътрудничество човек-робот</h2>
+    <p>Ко-роботите (collaborative robots) са проектирани да работят заедно с хора в една среда. Те са по-безопасни, по-гъвкави и лесни за програмиране от традиционните индустриални роботи.</p>
+  </section>
+
+  <section>
+    <h2>Биомедицина</h2>
+    <p>Роботите ще станат стандарт в хирургията, рехабилитацията и грижата за пациенти. Миниатюрни роботи вече се тестват за доставка на лекарства директно в организма.</p>
+  </section>
+
+  <section>
+    <h2>Етични въпроси</h2>
+    <p>С нарастването на автономността възникват въпроси за отговорност, приватност и трудови промени. Обществото трябва да разработи правила, които да гарантират безопасното и етично използване на роботите.</p>
+  </section>
+
+  <footer>
+    <p>IT Курсов Проект &mdash; Роботика</p>
+  </footer>
+
+</body>
+</html>   

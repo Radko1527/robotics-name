@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видове роботи</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; color: #222; line-height: 1.6; }
+    nav { background: #16213e; display: flex; justify-content: center; gap: 30px; padding: 15px; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; font-size: 1rem; }
+    nav a:hover { color: #4fc3f7; }
+    header { background: #1a1a2e; color: #fff; text-align: center; padding: 80px 20px; }
+    header h1 { font-size: 2.5rem; }
+    section { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+    section h2 { font-size: 1.8rem; margin-bottom: 15px; color: #1a1a2e; }
+    section p { margin-bottom: 15px; font-size: 1.05rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+    .card { background: #f4f4f8; border-radius: 10px; padding: 25px; }
+    .card h3 { margin-bottom: 10px; color: #1a1a2e; }
+    footer { background: #1a1a2e; color: #a0a0c0; text-align: center; padding: 30px 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Начало</a>
+    <a href="istoria.html">История</a>
+    <a href="vrednosti.html">Видове</a>
+    <a href="budeshno.html">Бъдеще</a>
+  </nav>
+
+  <header>
+    <h1>Видове роботи</h1>
+  </header>
+
+  <section>
+    <div class="cards">
+      <div class="card">
+        <h3>Индустриални</h3>
+        <p>Фиксирани роботи за производство — заваряване, боядисване, сглобяване. Работят в контролирана среда.</p>
+      </div>
+      <div class="card">
+        <h3>Автономни</h3>
+        <p>Движат се самостоятелно в динамична среда — марсоходи, безпилотни коли, дронове.</p>
+      </div>
+      <div class="card">
+        <h3>Хуманоидни</h3>
+        <p>Приличат на човек — могат да използват човешки инструменти и среди. Примери: ASIMO, Atlas, Sophia.</p>
+      </div>
+      <div class="card">
+        <h3>Микророботи</h3>
+        <p>Миниатюрни роботи за медицински приложения — доставка на лекарства, хирургия на клетъчно ниво.</p>
+      </div>
+      <div class="card">
+        <h3>Бионични</h3>
+        <p>Вдъхновени от природата — робот-пеперуда, робот-риба, робот-паяк.</p>
+      </div>
+      <div class="card">
+        <h3>Социални</h3>
+        <p>Проектирани за взаимодействие с хора — рецепционисти, асистенти, образователни роботи.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>IT Курсов Проект &mdash; Роботика</p>
+  </footer>
+
+</body>
+</html>   

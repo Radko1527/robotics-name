@@ -1,0 +1,118 @@
+!DOCTYPE html
+html lang=bg
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  titleРоботикаtitle
+  style
+     { margin 0; padding 0; box-sizing border-box; }
+    body { font-family 'Segoe UI', sans-serif; color #222; line-height 1.6; }
+
+    nav {
+      background #16213e;
+      display flex;
+      justify-content center;
+      gap 30px;
+      padding 15px;
+      position sticky;
+      top 0;
+    }
+    nav a {
+      color #fff;
+      text-decoration none;
+      font-size 1rem;
+    }
+    nav ahover { color #4fc3f7; }
+
+    header {
+      background #1a1a2e;
+      color #fff;
+      text-align center;
+      padding 100px 20px;
+    }
+    header h1 { font-size 3rem; margin-bottom 10px; }
+    header p { font-size 1.2rem; color #a0a0c0; }
+
+    section {
+      max-width 900px;
+      margin 0 auto;
+      padding 60px 20px;
+    }
+    section h2 { font-size 2rem; margin-bottom 15px; color #1a1a2e; }
+    section p { margin-bottom 15px; font-size 1.05rem; }
+
+    .cards {
+      display grid;
+      grid-template-columns repeat(auto-fit, minmax(250px, 1fr));
+      gap 20px;
+      margin-top 20px;
+    }
+    .card {
+      background #f4f4f8;
+      border-radius 10px;
+      padding 25px;
+    }
+    .card h3 { margin-bottom 10px; color #1a1a2e; }
+
+    footer {
+      background #1a1a2e;
+      color #a0a0c0;
+      text-align center;
+      padding 30px 20px;
+      margin-top 40px;
+    }
+  style
+head
+body
+
+  nav
+    a href=index.htmlНачалоa
+    a href=istoria.htmlИсторияa
+    a href=vrednosti.htmlВидовеa
+    a href=budeshno.htmlБъдещеa
+  nav
+
+  header
+    h1Роботикаh1
+    pКак машините променят светаp
+  header
+
+  section
+    h2Какво е роботикаh2
+    pРоботиката е област на инженерството и информатиката, занимаваща се с проектирането, изграждането, управлението и използването на роботи. Роботите са програмируеми машини, способни да изпълняват задачи, обикновено свързани с човешка дейност.p
+    pОт производствените цехове до космическото изследване, роботиката комбинира машиностроене, електроника и софтуер, за да създаде системи, които могат да усещат, мислят и действат в физическия свят.p
+  section
+
+  section
+    h2Основни областиh2
+    div class=cards
+      div class=card
+        h3Индустриални роботиh3
+        pИзползват се в производството за заваряване, боядисване, сглобяване и опаковане. Повишават скоростта, прецизността и безопасността в заводите.p
+      div
+      div class=card
+        h3Служебни роботиh3
+        pПроектирани да помагат на хората в ежедневието — почистване, доставка, здравеопазване и образование.p
+      div
+      div class=card
+        h3Космос и изследванияh3
+        pРоботи като марсоходите на NASA изследват планети и среди, твърде опасни или отдалечени за хора.p
+      div
+      div class=card
+        h3ИИ и автономностh3
+        pСовременните роботи използват машинно обучение, за да вземат решения, навигират в среди и взаимодействат с хората.p
+      div
+    div
+  section
+
+  section
+    h2Защо е важноh2
+    pРоботиката е една от най-бързо развиващите се области в технологиите. С напредъка на изкуствения интелект и сензорните технологии, роботите стават по-способни, по-достъпни и по-достъпни по цена. Разбирането на роботиката е необходимо за всеки, работещ в IT, инженерството или науката за данни.p
+  section
+
+  footer
+    pIT Курсов Проект &mdash; Роботикаp
+  footer
+
+body
+html   
